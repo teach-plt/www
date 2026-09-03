@@ -1,7 +1,7 @@
 ---
 title: Programming Language Technology
 subtitle: DAT151 (Chalmers) / DIT231 (GU)
-date: Winter Term 2025 (LP2)
+date: Winter Term 2026 (LP2)
 ---
 
 <link rel="stylesheet" href="gh-fork-ribbon.css" />
@@ -10,9 +10,9 @@ date: Winter Term 2025 (LP2)
 
 [Canvas](https://chalmers.instructure.com/courses/36705) /
 [GitLab](https://git.chalmers.se/courses/dat151) /
-[Schedule (TimeEdit)](https://cloud.timeedit.net/chalmers/web/public/ri10794Q057Z05Q66065Y755yZ0Q6W9759562Q5.html) /
-[Slack](https://plt2025.slack.com/) ([Join Slack!](https://join.slack.com/t/plt2025/shared_invite/zt-3hapcdtfn-fToy857Q_ELojF7F3Q5WEQ)) /
-[Chalmers studieportal](https://www.student.chalmers.se/sp/course?course_id=40144) /
+[Schedule (TimeEdit)](https://cloud.timeedit.net/chalmers/web/public/ri157767g60ZQYQ7565565y75015QZ01W00x51ZQ0.html) /
+[Slack](https://plt2026.slack.com/) ([Join Slack!](https://join.slack.com/t/plt2026/shared_invite/zt-3hapcdtfn-fToy857Q_ELojF7F3Q5WEQ)) /
+[Chalmers studieportal](https://www.student.chalmers.se/sp/course?course_id=44317) /
 [GU ad (sv)](https://www.gu.se/studera/hitta-utbildning/programspraksteknik-dit231) /
 [GU kursplan](http://kursplaner.gu.se/pdf/kurs/sv/DIT231) /
 [GU course description](http://kursplaner.gu.se/pdf/kurs/en/DIT231) /
@@ -25,42 +25,42 @@ campus in
 **[HC2](http://maps.chalmers.se/#23e2df72-cbb9-4aff-825a-1a282e9618d6)**
 and in
 [Zoom](https://chalmers.instructure.com/courses/36705/external_tools/419).
-**No lecture nor labs on Tue 18 Nov due to [DatE-IT](https://date-it.se/).**
+**No lecture nor labs on Tue 17 Nov due to [DatE-IT](https://date-it.se/).**
 Recordings of the lectures can be found in the [Canvas Media Gallery](https://chalmers.instructure.com/courses/36705/external_tools/29).
 
 Material: plt = course book, dragon = Dragon book. Slides follow closely the plt book.
 
 | Date | Time | Who | Title | Lecture material | Reading material |
 |------|------|-----|-------|------------------|------------------|
-| Tue 04/11 | 13-15 | [AA] | PL Design, Compilation Phases | [live coding](live/2025/live-1-Calc-bnfc.zip) | [slides](plt-book/ipl-book/slides/1-slides-ipl-book.pdf), plt 1, dragon 1, [git](notes/git-primer.html) |
-| Thu 06/11 | 13-15 | [AA] | Grammars / BNFC / Hands-on with Lab 1 | [LBNF syntax summary](notes/bnfc.html) | [slides](plt-book/ipl-book/slides/2-slides-ipl-book.pdf), plt 2, dragon 2.8.2,4.1-4.3 |
-| Tue 11/11 | 13-15 | [AA] | Formal languages, lexing, and parsing | [shift-reduce parsing](notes/sr-states.md), [LR-table](notes/LR-table.html), [lr-demo](https://github.com/teach-plt/lr-demo) | [slides](plt-book/ipl-book/slides/3-slides-ipl-book.pdf), plt 3, dragon 3,4 |
-| Thu 13/11 | 13-15 | [MM] | Type checking | [script](notes/type-checking.html), [transcript 2025-11-13](notes/2025/lec4-type-checking.html) | [slides](plt-book/ipl-book/slides/4-slides-ipl-book.pdf), plt 4, dragon 5,6 |
-| *Mon 17/11* | *23* |     | *Lab 1 deadline* |  |  |
-| Tue 18/11 | 10-17 |      | [DatE-IT](https://date-it.se/), no lecture, no labs |  |
-| Thu 20/11 | 13-15 | [MM] | Interpreting | [new slides](https://www.cse.chalmers.se/~myreen/talks/05-interpreter.pdf), [script](notes/interpreter.html) | [old slides](plt-book/ipl-book/slides/5-slides-ipl-book.pdf), plt 5 |
-| Tue 25/11 | 13-15 |      | *lecture postponed due to illness* |  |
-| Thu 27/11 | 13-14 | [MM] | Hands-on with Lab 2 (Haskell) | [zip of code](https://www.cse.chalmers.se/~myreen/zips/interpreter-live-code.zip) | [script: monadic interpreter](notes/monads.html) |
-| Thu 27/11 | 14-15 | [MM] | Hands-on with Lab 2 (Java) | [script](notes/java.html), [Annotated.java](notes/Annotated.java) |  |
-| Tue 02/12 | 13-15 | [MM] | Code generation + live coding | [zip of code](https://www.cse.chalmers.se/~myreen/zips/live-coding-codegen.zip), [new slides](https://www.cse.chalmers.se/~myreen/talks/07-code-generation.pdf), [script](notes/compilation.html), [prime.c](notes/prime.c), [prime.j](notes/prime.j) | [slides](plt-book/ipl-book/slides/6-slides-ipl-book.pdf), plt 6, dragon 6,7 |
-| *Wed 03/12* | *23* |     | *Lab 2 deadline* |  |
-| Thu 04/12 | 13-15 | [AA] | Functional programming languages | [script](notes/cbn-cbv.html) | [slides](plt-book/ipl-book/slides/7-slides-ipl-book.pdf), plt 7, dragon 6.5,7.3 |
-| Tue 09/12 | 13-15 | [AA] | Type inference and polymorphism | [script](notes/typing.html), [visualization tool](https://github.com/teach-plt/visualize-type-inference) | plt 7.7-9 |
-| Thu 11/12 | 13-14 | [AA] | Hands-on with Lab 4 (Haskell) | [live code](live/2025/lab4/Interpreter.hs) |  |
-| Thu 11/12 | 14-15 | [AA] | Hands-on with Lab 4 (Java)    | [live code](live/2025/lab4/Interpreter.java) |  |
-| Tue 16/12 | 13-15 | [AA] | Dependent types (Agda) | live coding [start](live/2025/agda/JVM-start.agda), [result](live/2025/agda/JVM.agda) |  |
-| *Wed 17/12* | *23* |     | *Lab 3 deadline* |  |  |
-| Thu 18/12 | 13-15 | [AA] | Preparing for the exam | last year's [exam](exams/exam-plt-2025-3.pdf), live [solution](live/2025/exam.md) |  |
+| Tue 03/11 | 13-15 | [AA] | PL Design, Compilation Phases | [live coding](live/2026/live-1-Calc-bnfc.zip) | [slides](plt-book/ipl-book/slides/1-slides-ipl-book.pdf), plt 1, dragon 1, [git](notes/git-primer.html) |
+| Thu 05/11 | 13-15 | [AA] | Grammars / BNFC / Hands-on with Lab 1 | [LBNF syntax summary](notes/bnfc.html) | [slides](plt-book/ipl-book/slides/2-slides-ipl-book.pdf), plt 2, dragon 2.8.2,4.1-4.3 |
+| Tue 10/11 | 13-15 | [AA] | Formal languages, lexing, and parsing | [shift-reduce parsing](notes/sr-states.md), [LR-table](notes/LR-table.html), [lr-demo](https://github.com/teach-plt/lr-demo) | [slides](plt-book/ipl-book/slides/3-slides-ipl-book.pdf), plt 3, dragon 3,4 |
+| Thu 12/11 | 13-15 | [MM] | Type checking | [script](notes/type-checking.html), [transcript 2026-11-13](notes/2026/lec4-type-checking.html) | [slides](plt-book/ipl-book/slides/4-slides-ipl-book.pdf), plt 4, dragon 5,6 |
+| *Mon 16/11* | *23* |     | *Lab 1 deadline* |  |  |
+| Tue 17/11 | 10-17 |      | [DatE-IT](https://date-it.se/), no lecture, no labs |  |
+| Thu 19/11 | 13-15 | [MM] | Interpreting | [new slides](https://www.cse.chalmers.se/~myreen/talks/05-interpreter.pdf), [script](notes/interpreter.html) | [old slides](plt-book/ipl-book/slides/5-slides-ipl-book.pdf), plt 5 |
+| Tue 24/11 | 13-15 |      | *lecture postponed due to illness* |  |
+| Thu 26/11 | 13-14 | [MM] | Hands-on with Lab 2 (Haskell) | [zip of code](https://www.cse.chalmers.se/~myreen/zips/interpreter-live-code.zip) | [script: monadic interpreter](notes/monads.html) |
+| Thu 26/11 | 14-15 | [MM] | Hands-on with Lab 2 (Java) | [script](notes/java.html), [Annotated.java](notes/Annotated.java) |  |
+| Tue 01/12 | 13-15 | [MM] | Code generation + live coding | [zip of code](https://www.cse.chalmers.se/~myreen/zips/live-coding-codegen.zip), [new slides](https://www.cse.chalmers.se/~myreen/talks/07-code-generation.pdf), [script](notes/compilation.html), [prime.c](notes/prime.c), [prime.j](notes/prime.j) | [slides](plt-book/ipl-book/slides/6-slides-ipl-book.pdf), plt 6, dragon 6,7 |
+| *Wed 02/12* | *23* |     | *Lab 2 deadline* |  |
+| Thu 03/12 | 13-15 | [AA] | Functional programming languages | [script](notes/cbn-cbv.html) | [slides](plt-book/ipl-book/slides/7-slides-ipl-book.pdf), plt 7, dragon 6.5,7.3 |
+| Tue 08/12 | 13-15 | [AA] | Type inference and polymorphism | [script](notes/typing.html), [visualization tool](https://github.com/teach-plt/visualize-type-inference) | plt 7.7-9 |
+| Thu 10/12 | 13-14 | [AA] | Hands-on with Lab 4 (Haskell) | [live code](live/2026/lab4/Interpreter.hs) |  |
+| Thu 10/12 | 14-15 | [AA] | Hands-on with Lab 4 (Java)    | [live code](live/2026/lab4/Interpreter.java) |  |
+| Tue 15/12 | 13-15 | [AA] | Dependent types (Agda) | live coding [start](live/2026/agda/JVM-start.agda), [result](live/2026/agda/JVM.agda) |  |
+| *Wed 16/12* | *23* |     | *Lab 3 deadline* |  |  |
+| Thu 17/12 | 13-15 | [AA] | Preparing for the exam | last year's [exam](exams/exam-plt-2026-3.pdf), live [solution](live/2026/exam.md) |  |
 
-|    2026     |               |                      |                   |
+|    2027     |               |                      |                   |
 |:-----------:|---------------|----------------------|-------------------|
-| *Mon 12/01* | *23*          | *Lab 4 deadline*     |                   |
-| *Thu 15/01* | *8.30-12.30*  | *Exam*               | [solution](exams/solutions-plt-2026-1.pdf) |
-| *Fri 23/01* | *23*          | *Final lab deadline* | *all lab returns* |
-| *Wed 28/01* | *14.30-15.30* | *Exam review*        | EDIT 6128         |
-| *Mon 30/03* | *23*          | *Reexam lab deadline*|                   |
-| *Thu 09/04* | *8.30-12.30*  | *First reexam*       |                   |
-| *Thu 27/08* | *14-18*       | *Second reexam*      |                   |
+| *Mon 11/01* | *23*          | *Lab 4 deadline*     |                   |
+| *Thu 14/01* | *8.30-12.30*  | *Exam*               | [solution](exams/solutions-plt-2027-1.pdf) |
+| *Fri 22/01* | *23*          | *Final lab deadline* | *all lab returns* |
+| *Wed 27/01* | *14.30-15.30* | *Exam review*        | EDIT 6128         |
+| *Mon 29/03* | *23*          | *Reexam lab deadline*|                   |
+| *Thu 01/04* | *8.30-12.30*  | *First reexam*       |                   |
+| *Thu 26/08* | *14-18*       | *Second reexam*      |                   |
 
 The official course schema is in
 [Time Edit](https://cloud.timeedit.net/chalmers/web/public/ri10794Q057Z05Q66065Y755yZ0Q6W9759562Q5.html).
@@ -121,8 +121,8 @@ Do not give away any lab solutions when you ask or answer questions!
 Lab supervision is offered in room
 [ED3354](http://maps.chalmers.se/#45ea04d0-4a90-4a18-9842-55599dbbb093)
 and online on Tue, Thu and Fri.
-Starting 12 Nov we offer Zoom-only supervision on Wednesdays 15:15-17:00.
-The lab rooms and supervision are available from Tue 04 Nov till Fri 19 Dec 2025.
+Starting 11 Nov we offer Zoom-only supervision on Wednesdays 15:15-17:00.
+The lab rooms and supervision are available from Tue 03 Nov till Fri 18 Dec 2026.
 Attendance is voluntary.
 
 | Day |    Time     | Location     | Supervisors            |
@@ -133,10 +133,10 @@ Attendance is voluntary.
 | Fri | 13:15-15:00 | Zoom, ED3354 | Andras, Jeremy, David  |
 
 Extra Zoom-only supervision session will be provided:
-- Wed 7 Jan 2026 15:15-17:00 (Jeremy, Jonas)
-- Thu 8 Jan 2026 15:15-17:00 (Andras, David)
+- Wed 6 Jan 2027 15:15-17:00 (Jeremy, Jonas)
+- Thu 7 Jan 2027 15:15-17:00 (Andras, David)
 
-We use [Slack](https://plt2025.slack.com/) to organize the lab supervision. [Please join](https://join.slack.com/t/plt2025/shared_invite/zt-3hapcdtfn-fToy857Q_ELojF7F3Q5WEQ) our Slack workspace and the channel `#queue`.
+We use [Slack](https://plt2026.slack.com/) to organize the lab supervision. [Please join](https://join.slack.com/t/plt2026/shared_invite/zt-3hapcdtfn-fToy857Q_ELojF7F3Q5WEQ) our Slack workspace and the channel `#queue`.
 
 The TAs will be present in lab rooms during lab supervision slots, available for help both in-person and virtually.
 To ask for help, just send a ticket request through the `#queue` Slack channel.
@@ -156,10 +156,10 @@ To ask for help, just send a ticket request through the `#queue` Slack channel.
 You have to pass the labs to pass the course.
 However, the course grade is determined solely by the exam.
 
-- Lab 1 - parser (deadline 17/11)
-- Lab 2 - type checker and interpreter (deadline 03/12)
-- Lab 3 - code generator (deadline 17/12)
-- Lab 4 - functional language interpreter (deadline 11/01/2026)
+- Lab 1 - parser (deadline 16/11)
+- Lab 2 - type checker and interpreter (deadline 02/12)
+- Lab 3 - code generator (deadline 16/12)
+- Lab 4 - functional language interpreter (deadline 10/01/2027)
 
 The labs are quite substantial, so please set aside at least 30 full working hours (4 full working days) before the deadline.
 It is recommended to start at least 10 days before the deadline.
@@ -226,7 +226,7 @@ The written exam determines the course grade, the usual grading scales apply:
 Chalmers: 5, 4, 3, U;
 Gothenburg University: VG, G, U.
 
-Exam dates: 15 Jan 2026 am J, 9 Apr 2026 am J, 27 Aug 2026 pm J.
+Exam dates: 15 Jan 2027 am J, 9 Apr 2027 am J, 27 Aug 2027 pm J.
 
 The exam tests the understanding of the course contents from a more high-level view, e.g., the underlying theoretical concepts.
 The exam has the same structure as these [old exams](exams/)
@@ -305,9 +305,9 @@ Note that updates to the initialization script only take effect when the shell i
 
 Recent versions of the following Haskell tools need to be installed and in your `PATH`.
 
-- [Haskell Stack](https://docs.haskellstack.org/en/stable/), e.g. version 3.7.1
+- [Haskell Stack](https://docs.haskellstack.org/en/stable/), e.g. version 3.11.1
 - The Haskell compiler [GHC](https://www.haskell.org/ghc/) version 9.6.7
-- BNFC, the [BNF Converter](https://bnfc.digitalgrammars.com/), e.g. version 2.9.6
+- BNFC, the [BNF Converter](https://bnfc.digitalgrammars.com/), e.g. version 2.9.6.3
 - Haskell lexer generator [Alex](https://haskell-alex.readthedocs.io/en/stable/)
 - Haskell parser generator [Happy](https://haskell-happy.readthedocs.io/en/stable/)
 
@@ -352,12 +352,12 @@ for DAT151 Programming language technology.
 
 | Program | @student.chalmers.se |     Name     |
 |:-------:|:--------------------:|:------------:|
-| MPALG  | ali0408mousa@gmail.com   | Ali Mousa Baqer Al-Muslim |
-| MPSOF  | aoxinyan@gmail.com       | Xinyan Ao                 |
-| MPALG  | matistjati@outlook.com   | Joshua Bergman Andersson  |
-| MPCSN  | hallinal                 | Albin Hallin              |
+| MPALG  | | |
+| MPSOF  | | |
+| MPALG  | | |
+| MPCSN  | | |
 
 <hr>
 <p>
-<a href="https://teach-plt.github.io/www/">https://teach-plt.github.io/www/</a>, (C) Andreas Abel 2025
+<a href="https://teach-plt.github.io/www/">https://teach-plt.github.io/www/</a>, (C) Andreas Abel 2026
 </p>
