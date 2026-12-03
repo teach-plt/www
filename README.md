@@ -8,8 +8,10 @@ date: Winter Term 2026 (LP2)
 <style>.github-fork-ribbon:before { background-color: #333; }</style>
 <a class="github-fork-ribbon" href="https://github.com/teach-plt/www" data-ribbon="Sources on GitHub" title="Sources on GitHub">Sources on GitHub</a>
 
-[Canvas](https://chalmers.instructure.com/courses/36705) /
-[GitLab](https://git.chalmers.se/courses/dat151) /
+**The official course page is on [Canvas](https://canvas.chalmers.se/courses/41588)!**
+
+[Canvas](https://canvas.chalmers.se/courses/41588) /
+[GitLab](https://git.chalmers.se/courses/dat151/2026) /
 [Schedule (TimeEdit)](https://cloud.timeedit.net/chalmers/web/public/ri157767g60ZQYQ7565565y75015QZ01W00x51ZQ0.html) /
 [Slack](https://plt2026.slack.com/) ([Join Slack!](https://join.slack.com/t/plt2026/shared_invite/zt-3hapcdtfn-fToy857Q_ELojF7F3Q5WEQ)) /
 [Chalmers studieportal](https://www.student.chalmers.se/sp/course?course_id=44317) /
@@ -24,9 +26,9 @@ Lectures are Tuesdays and Thursdays, starting at **13:15**, both on
 campus in
 **[HC2](http://maps.chalmers.se/#23e2df72-cbb9-4aff-825a-1a282e9618d6)**
 and in
-[Zoom](https://chalmers.instructure.com/courses/36705/external_tools/419).
+[Zoom](https://canvas.chalmers.se/courses/41588/external_tools/419).
 **No lecture nor labs on Tue 17 Nov due to [DatE-IT](https://date-it.se/).**
-Recordings of the lectures can be found in the [Canvas Media Gallery](https://chalmers.instructure.com/courses/36705/external_tools/29).
+Recordings of the lectures can be found in the [Canvas Media Gallery](https://canvas.chalmers.se/courses/41588/external_tools/29).
 
 Material: plt = course book, dragon = Dragon book. Slides follow closely the plt book.
 
@@ -63,7 +65,7 @@ Material: plt = course book, dragon = Dragon book. Slides follow closely the plt
 | *Thu 26/08* | *14-18*       | *Second reexam*      |                   |
 
 The official course schema is in
-[Time Edit](https://cloud.timeedit.net/chalmers/web/public/ri10794Q057Z05Q66065Y755yZ0Q6W9759562Q5.html).
+[Time Edit](https://cloud.timeedit.net/chalmers/web/public/ri157767g60ZQYQ7565565y75015QZ01W00x51ZQ0.html).
 
 # Description
 
@@ -99,18 +101,19 @@ Those who have passed the course should be able to
 
 # Teachers
 
-- [Andreas Abel][AA] ([homepage](https://www.cse.chalmers.se/~abela/)), responsible course teacher and examiner.
-- [Magnus Myréen][MM] ([homepage](https://www.cse.chalmers.se/~myreen/)), course teacher.
+- [Magnus Myréen][MM] ([homepage](https://www.cse.chalmers.se/~myreen/)), responsible course teacher and examiner.
+- [Andreas Abel][AA] ([homepage](https://www.cse.chalmers.se/~abela/)), course teacher.
 
 [AA]: https://www.chalmers.se/en/persons/abela/
 [MM]: https://www.chalmers.se/en/persons/myreen/
 
 Assistants:
 
-- [András Kovács](https://www.chalmers.se/personer/andrask/)
-- [David Wärn](https://www.chalmers.se/personer/warnd/) ([homepage](https://dwarn.se))
+- Édua Kun
+- Evan Cavallo
 - [Jeremy Pope](https://www.chalmers.se/en/persons/popje/)
 - [Jonas Höfer](https://www.chalmers.se/personer/hoferj/)
+- Sofia Brookie
 
 Questions regarding this class (organization, content, labs) should be asked publicly on the Slack forum in the most cases.
 You are also welcome to answer questions by others.
@@ -132,9 +135,11 @@ Attendance is voluntary.
 | Thu | 15:15-17:00 | Zoom, ED3354 | Magnus, Andras         |
 | Fri | 13:15-15:00 | Zoom, ED3354 | Andras, Jeremy, David  |
 
+<!--
 Extra Zoom-only supervision session will be provided:
 - Wed 6 Jan 2027 15:15-17:00 (Jeremy, Jonas)
 - Thu 7 Jan 2027 15:15-17:00 (Andras, David)
+-->
 
 We use [Slack](https://plt2026.slack.com/) to organize the lab supervision. [Please join](https://join.slack.com/t/plt2026/shared_invite/zt-3hapcdtfn-fToy857Q_ELojF7F3Q5WEQ) our Slack workspace and the channel `#queue`.
 
@@ -174,7 +179,7 @@ After the first lab has been submitted, the groups are fixed. (Should you nevert
 The labs will be published in your Gitlab group and a solution repository will be created for you there.
 Submission of your solution is by creating a `submission` tag in the repository.
 Please read the detailed **lab instructions** at:
-<https://chalmers.instructure.com/courses/36705/pages/lab-infrastructure-on-chalmers-gitlab>
+<https://canvas.chalmers.se/courses/41588/pages/lab-infrastructure-on-chalmers-gitlab>
 
 ## Lab grading
 
