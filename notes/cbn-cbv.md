@@ -142,6 +142,8 @@ Free variable computation:
     FV(λ x → e)                  = FV(e) \ {x}
     FV(let x₁=e₁;...;xₙ=eₙ in f) = FV(e₁,...,eₙ) ∪ (FV(f) \ {x₁,...,xₙ})
 ```
+**Exercise:** Compute the free variables of `(λ f x → f x) (λ y → x)`.
+
 An expression without free variables is called _closed_, otherwise _open_.
 For closed expression, we are interested in their _value_.
 
@@ -188,10 +190,14 @@ Does `R` contain itself?
         = not (not (R R))
         = not (not (not ...))
 
+The Russel paradox `R R` is a diverging term
+with the limit being an infinite nesting of the negation function `not`.
+(Its truth value thus oszillates between true and false forever.)
+
 _Note_: The Russell paradox is named after
-[Bertrand Russell](https://en.wikipedia.org/wiki/Bertrand_Russell).
+[Bertrand Russell (1872-1970)](https://en.wikipedia.org/wiki/Bertrand_Russell).
 It pointed out an inconsistency in
-[Georg Cantor](https://en.wikipedia.org/wiki/Georg_Cantor)'s naive set theory.
+[Georg Cantor (1845-1918)](https://en.wikipedia.org/wiki/Georg_Cantor)'s naive set theory.
 
 
 Reduction
@@ -213,7 +219,7 @@ This is formally a _small-step_ semantics `e ↦ e'`, called _reduction_.
 Reduction rules:
 ```haskell
     (λ x → f) e               ↦  f[x=e]    -- named β by Alonzo Church
-    let x = e in f            ↦  f[x=e]
+    let x = e in f            ↦  f[x=e]    -- derived from β
     let x₁=e₁;...;xₙ=eₙ in f  ↦  f[x₁=e₁;...;xₙ=eₙ]
 ```
 The lhs (left hand side) is called a _redex_ (reducible expression)
@@ -221,10 +227,9 @@ and the rhs (right hand side) its _reduct_.
 
 _Strategy_ question: where and under which conditions can these rules be applied?
 
-1. Full reduction: anywhere and unconditional
+1. Full reduction: anywhere and unconditional.
 2. Leftmost-outermost reduction: Reduce the redex which is closest to
-   the root of the expression tree, and if several exist, the leftmost
-   of these.
+   the root of the expression tree, and if several exist, the leftmost of these.
 3. Leftmost-innermost: Reduce the leftmost redex that does not contain any redexes in subexpressions.
 4. Call-by-name: same as 2. but never reduce under λ.
 5. Call-by-value: same as 3. but never reduce under λ, and thus do not consider anything under a λ as a redex.
@@ -239,10 +244,12 @@ Possible reducts:
 2. `λ f → (λ x → x) f (f ((λ z → z) 42)))`
 3. `(λ y f → (λ x → x) f (f y)) 42`
 
-[menti.com 2933 3511](https://www.menti.com/al84fn73xr94)
+**Exercise:** Match these reducts to a specific strategy (2-5) where possible!
 
 
 ### Substitution
+
+[menti.com 2933 3511](https://www.menti.com/al84fn73xr94)
 
 Substitution `f[x=e]` of course does not substitute _bound_ occurrences of `x` in `f`:
 ```
@@ -360,7 +367,7 @@ Application:
      -----------------------------
      γ ⊢ e₁ e₂ ⇓ v
 ```
-Exercise:  Evaluate `(((λ x₁ → λ x₂ → λ x₃ → x₁ + x₃) 1) 2) 3`
+**Exercise:**  Evaluate `(((λ x₁ → λ x₂ → λ x₃ → x₁ + x₃) 1) 2) 3`
 
 Rules for integer expressions:
 ```
@@ -372,6 +379,16 @@ Rules for integer expressions:
      ---------------- n = n₁ + n₂
      γ ⊢ e₁ + e₂ ⇓ n
 ```
+
+**Exercise:** Turn the evaluation rules into a function `eval γ e ` that returns `v` if `γ ⊢ x ⇓ v`.
+```haskell
+    eval γ x                  = lookup γ x
+    eval γ (let x = e₁ in e₂) = eval (γ, x = eval γ e₁) e₂
+    ...
+```
+The function `eval` is partial.  Give inputs `γ` and `e` so that `eval γ e` does not terminate!
+
+#### Analysis
 
 Drawback of call-by-value: unused arguments are still evaluated.
 
@@ -420,6 +437,10 @@ Application:
 ```
 Rules for integer expressions: (unchanged).
 
+**Exercise:** Like for call-by-value, turn this judgement into an evaluation function.
+Can you still give a counterexample to termination?
+
+#### Analysis
 
 Comparing cbn (call-by-name) with cbv (call-by-value):
 
@@ -468,7 +489,7 @@ Step visualization with https://github.com/well-typed/visualize-cbn:
 <script type="text/javascript" src="twice-double.js"></script>
 </div>
 
-Literature to study call-by-need:
+Literature to study for call-by-need:
 
 - big-step semantics:
 
