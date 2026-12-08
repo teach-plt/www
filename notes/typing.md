@@ -69,6 +69,8 @@ Quiz ([menti.com](https://www.menti.com/aldxaquzewwn) 84 744 66): What is the or
     (int → int) → ((int → int) → int) → int
 
 
+Quiz ([menti.com](https://www.menti.com/?code=22471026) 2247 1026): Relation between types and terms.
+
 
 Typing rules
 ------------
